@@ -26,3 +26,4 @@ Daarna besloten Daan en ik ook nog [deze website](https://www.kalso.com) te test
 
 ## Woensdag 
 Op Woensdag heb ik veel geschetst tijdens het schetsen heb ik wat inspiratie gehaald uit deze site. 
+![schets](https://github.com/JuulVrasdonk/ilojo-bar/blob/main/schets.png)
