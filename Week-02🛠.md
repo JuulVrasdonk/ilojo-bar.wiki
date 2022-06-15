@@ -4,6 +4,9 @@ Op Maandag besloten we dat we eerst in Figma een ontwerp zouden maken. We hebben
 ### Basis bepalen
 We begonnen eerst maar eens met het bepalen van grote bepaalde elementen voor de look-feel van de site. Hierin begonnen we te kijken naar verschillende fonts. 
 
-<img src="https://github.com/JuulVrasdonk/ilojo-bar/blob/main/lettertypes.png"
+<img src="https://github.com/JuulVrasdonk/ilojo-bar/blob/main/assets/lettertypes.png"
      alt="fonts"
-     style="max-width: 100px;" />
+     width= "350px" />
+
+Uiteindelijk kozen we uit deze fonts, het **Roxborough CF** font, in combinatie met **Helvetica Neue**. 
+
