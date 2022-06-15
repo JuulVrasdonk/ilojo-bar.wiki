@@ -9,4 +9,8 @@ We begonnen eerst maar eens met het bepalen van grote bepaalde elementen voor de
      width= "350px" />
 
 Uiteindelijk kozen we uit deze fonts, het **Roxborough CF** font, in combinatie met **Helvetica Neue**. 
+Dit voegde samen om een soort krantenkoppen effect te creëren.
 
+<img src="https://github.com/JuulVrasdonk/ilojo-bar/blob/main/assets/chosen-font.png"
+     alt="fonts"
+     width= "350px" />
