@@ -25,5 +25,5 @@ Daarna besloten Daan en ik ook nog [deze website](https://www.kalso.com) te test
 **Conclusie:** GSAP kan nog wel gebruikt worden op de meeste devices. Maar hier is ook nog wel echt Progressive enhancement bij nodig. 
 
 ## Woensdag 
-Op Woensdag heb ik veel geschetst tijdens het schetsen heb ik wat inspiratie gehaald uit deze site. 
+Op Woensdag heb ik veel geschetst tijdens het schetsen heb ik wat inspiratie gehaald uit [deze site](https://calem.pt/douro/). 
 ![schets](https://github.com/JuulVrasdonk/ilojo-bar/blob/main/schets.png)
