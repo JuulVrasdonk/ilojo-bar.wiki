@@ -31,5 +31,14 @@ Hierin is ```.papergradient``` een div die ik over ```<Image />``` heen leg.
 
 Ik kreeg met deze techniek alleen niet helemaal het resultaat dat we wilden. Ik besloot de scheuren allemaal apart te maken in Figma, zodat de scheuren er natuurlijke uitzagen en beter overliepen. 
 
-https://github.com/JuulVrasdonk/ilojo-bar/blob/main/assets/scheuren.png
+<img src="https://github.com/JuulVrasdonk/ilojo-bar/blob/main/assets/scheuren.png"
+     alt="fonts"
+     />
 
+## Woensdag
+Op Woensdag had ik een code review met Joost. Hierin vertelde hij dat we beter 1 component konden gebruiken om alle verhalen in de main te laden. Ik snapte niet zo goed wat hij bedoelde. We spraken af om er later samen nog ff naar te kijken. Verder heb ik gewerkt aan wat kleine styling dingetjes. Maar niets noemenswaardigs. Woensdag was geen goede dag voor mij. 
+
+## Donderdag
+
+## Vrijdag 
+Op Vrijdag was ik niet op school. Ik zou hierdoor het tweede gesprek met Femke missen. Maar gelukkig had Femke zich ook vergist in het tijdstip waardoor het gesprek werd verplaatst naar de volgende Maandag. 
