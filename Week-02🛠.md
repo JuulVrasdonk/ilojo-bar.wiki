@@ -6,4 +6,4 @@ We begonnen eerst maar eens met het bepalen van grote bepaalde elementen voor de
 
 <img src="https://github.com/JuulVrasdonk/ilojo-bar/blob/main/lettertypes.png"
      alt="fonts"
-     style="width: 100px;" />
+     style="max-width: 100px;" />
