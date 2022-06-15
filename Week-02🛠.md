@@ -114,19 +114,6 @@ import dummy from '../../../assets/ilojo-bar.jpg'
 ## Vrijdag 
 Ik ben vandaag vooral bezig geweest met de globale styling. Ik heb me dus bezig gehouden met dingen als fonts inladen, padding meegeven en de achtergrondkleur van de verschillende sections. Dit was niet hele grote klus. Daarna besloot ik me bezig te houden met het organiseren van de vele foto's. Dit had Daan Donderdag al gedaan, maar hij had de foto's geëxporteerd vanuit Figma waardoor de kwaliteit achteruit was gegaan. Ik besloot deze mindere foto's te vervangen voor de originele. Dit was nog best een grote klus, gezien de hoeveelheid foto's. 
 
-### Inladen van de foto's
-Uiteindelijk besloot ik al deze foto's ook nog in de ```<Image />``` component in te laden. Dit is meegeleverd component in het standaardpakket van Next. Dit component zorgt voor een aantal welkome optimalisatie's, waaronder het converten naar een ```.webp``` filetype (als het mogelijk is). Omdat onze website het natuurlijk goed moet doen in Nigeria waren dit soort optimalisatie vanuit Next erg welkom. Deze optimalisatie's tackelen al een van grote hordes. Namelijk, het inladen van afbeeldingen. 
-
-In Next laad je Images zo in: 
-
-```JSX
-<Image
-    alt="Ilojo bar top view"
-    src={architectTop}
-    layout="responsive"
-/>
-```
-
 ## Figma design
 <img src="https://github.com/JuulVrasdonk/ilojo-bar/blob/main/assets/Telefoon.jpg"
      alt="fonts"
