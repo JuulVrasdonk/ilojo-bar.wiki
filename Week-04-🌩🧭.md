@@ -24,4 +24,4 @@ Uiteindelijk zou de html per verhaal er ongeveer zo uit komen te zien:
 Na het gesprek met Joost wisten we goed wat we nog moesten doen. Eerst was het tijd om alle content in Graph te zetten. Daarna hebben we nog even gekeken naar het fetchen van data in Next. Maar we besloten ons daar verder in te verdiepen op Dinsdag.
 
 ## Dinsdag
-
+Op Dinsdagochtend heb ik me even bezig gehouden met de border van sommige afbeeldingen in ons design.
